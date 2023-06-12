@@ -1,4 +1,4 @@
-## Краткая информация и содержание
+## Шпаргалка по Postman
 
 Postman можно скачать вот [тут](https://www.postman.com/downloads/).
 
