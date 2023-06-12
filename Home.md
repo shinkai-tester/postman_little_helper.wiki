@@ -1,6 +1,6 @@
 ## Шпаргалка по Postman
 
-Postman можно скачать вот [тут](https://www.postman.com/downloads/).
+Postman можно скачать вот [тут](https://www.postman.com/downloads/), полезная документация [здесь](https://learning.postman.com/).
 
 Данная шпаргалка по Postman создана специально для комьюнити прекрасных тестировщиц [QA Sisters](https://sites.google.com/view/qasisters) в ходе работы над мастер-классом, посвященному Postman, для первой конференции [QA Sis Conf](http://qa-sis-conf.tilda.ws/).
 
