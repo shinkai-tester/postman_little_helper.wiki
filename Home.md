@@ -8,7 +8,6 @@ Postman можно скачать вот [тут](https://www.postman.com/downlo
 
 ### Содержание
 - [Основные понятия для работы с Postman](https://github.com/shinkai-tester/postman_little_helper/wiki/%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D0%BD%D1%8F%D1%82%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B-%D1%81-Postman)
-- Chai.js и Node.js
 - Пишем первые тесты из Snippets
 - Как достать данные из объекта и массива
 - Базовые тесты на ответ сервера
