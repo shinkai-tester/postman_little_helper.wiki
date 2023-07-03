@@ -50,7 +50,7 @@ pm.environment.unset(“key”);
 
 <img src="https://github.com/shinkai-tester/postman_little_helper/assets/57576102/e829c4b7-2985-43b2-8aab-ba00fd8ef62f" alt="Environments list" width="300">
 
-<img src="https://github.com/shinkai-tester/postman_little_helper/assets/57576102/8ebfd7a8-10ce-43f0-a7c0-665ff64ef96e" alt="Users env variables" width="910">
+<img src="https://github.com/shinkai-tester/postman_little_helper/assets/57576102/8ebfd7a8-10ce-43f0-a7c0-665ff64ef96e" alt="Users env variables" width="900">
 
 После создания переменной среды через GUI вы можете получить ее значение с помощью методов pm.environment.get("key") или pm.variables.get("key"), как указано ранее.
 
