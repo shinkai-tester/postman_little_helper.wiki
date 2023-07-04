@@ -20,5 +20,5 @@ Postman можно скачать вот [тут](https://www.postman.com/downlo
 
 Если у вас есть какие-то вопросы/предложения по поводу информации в Шпаргалке, вы можете обратиться к:
 
-:heart: <a target="_blank" href="https://t.me/alin_laegnor">Саше</a><br/>
-:heart: <a target="_blank" href="https://t.me/luckylera">Лере</a>
+👩‍💻 <a target="_blank" href="https://t.me/alin_laegnor">Саше</a><br/>
+👩‍💻 <a target="_blank" href="https://t.me/luckylera">Лере</a>
