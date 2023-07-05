@@ -90,3 +90,6 @@ if (ajv.errors) {
 ```
 
 Данный код использует библиотеку Ajv для валидации ответа сервера по заданной JSON-схеме. Если ответ соответствует схеме, то тест будет пройден успешно.
+
+Бонусная полезные ссылка :)
+https://postman-quick-reference-guide.readthedocs.io/en/latest/schema-validation.html
