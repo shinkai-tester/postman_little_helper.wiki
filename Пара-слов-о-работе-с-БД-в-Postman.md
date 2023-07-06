@@ -21,6 +21,10 @@ const query = "select ID, PACKAGE_ID from APPLICATION where CONTRACT_NUMBER = :C
 const contractNumber = pm.environment.get("ContractNumber"); //получаем переменную окружения
 const param = {CONTRACT_NUMBER: contractNumber}; //определяем значение параметра, которое будет подставляться в наш select 
 
+/*
+ Пример ConnectionString:
+{"host":"hostname.it.ru","port":1521,"user":"username","password":"passw0rd","database":"01.it.ru"}
+*/
 const body = {
     "driver": "oracle",
     "connection": JSON.parse(pm.environment.get("ConnectionString")), //получаем ConnectionString для подключения к базе
