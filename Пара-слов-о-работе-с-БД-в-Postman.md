@@ -12,7 +12,7 @@
 4. [Документация restdb.io: Подключение к вашей онлайн базе данных из Postman](https://restdb.io/docs/connect-to-your-online-database#connectXfromXpostman)
 5. [Статья: Выполнение SQL-запросов из Postman](https://code.likeagirl.io/run-sql-queries-from-postman-4f5fab242e3d)
 
-Кроме того, от [Ольги Назиной](http://testbase.ru/olga-nazina) есть тестовое [Shop API](http://shop.bugred.ru/), в котором можно получить информацию о товаре из БД. То есть подобное можно реализовать в своем проекте, например, на тестовом окружении, договорившись с разработчиками.
+Кроме того, у [Ольги Назиной](http://testbase.ru/olga-nazina) есть тестовое [Shop API](http://shop.bugred.ru/), в котором можно получить информацию о товаре из БД. То есть подобное можно реализовать в своем проекте, например, на тестовом окружении, договорившись с разработчиками.
 
 Пример от [Леры](https://t.me/luckylera): она смогла подключиться к Oracle БД из Postman, используя `pm.sendRequest()`. В примере показана отправка SQL-запроса к базе данных Oracle.
 
