@@ -4,15 +4,7 @@
 
 Но если очень хочется или надо, то можно попробовать осуществить проверки в БД.
 
-Во-первых, вот список ссылок, которые показались мне +- интересными:
-
-1. [Документация Postman](https://documenter.getpostman.com/view/5922408/RznJmGfn?version=latest)
-2. [Статья: Как подключиться к базе данных из Postman](https://medium.com/apis-with-valentine/how-to-connect-to-a-database-from-postman-fd19804eaba0)
-3. [Статья на LinkedIn: Интеграция базы данных с Postman и xmysql](https://www.linkedin.com/pulse/database-integration-postman-xmysql-umme-habiba/)
-4. [Документация restdb.io: Подключение к вашей онлайн базе данных из Postman](https://restdb.io/docs/connect-to-your-online-database#connectXfromXpostman)
-5. [Статья: Выполнение SQL-запросов из Postman](https://code.likeagirl.io/run-sql-queries-from-postman-4f5fab242e3d)
-
-Кроме того, у [Ольги Назиной](http://testbase.ru/olga-nazina) есть тестовое [Shop API](http://shop.bugred.ru/), в котором можно получить информацию о товаре из БД. То есть подобное можно реализовать в своем проекте, например, на тестовом окружении, договорившись с разработчиками.
+Например, у [Ольги Назиной](http://testbase.ru/olga-nazina) есть тестовое [Shop API](http://shop.bugred.ru/), в котором можно получить информацию о товаре из БД. То есть подобное можно реализовать в своем проекте, например, на тестовом окружении, договорившись с разработчиками.
 
 Пример от [Леры](https://t.me/luckylera): она смогла подключиться к Oracle БД из Postman, используя `pm.sendRequest()`. В примере показана отправка SQL-запроса к базе данных Oracle.
 
