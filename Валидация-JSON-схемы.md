@@ -76,17 +76,6 @@ const createNewItemSchema = {
 pm.test("Validate schema - new item creation response", () => {
     pm.response.to.have.jsonSchema(createNewItemSchema);
 });
-
-// Отображение ошибок для дебага
-const Ajv = require('ajv');
-ajv = new Ajv({logger: console});
-
-pm.test('Response in ' + request.name + ' matches the schema ItemInfoDto', function() {
-  pm.expect(ajv.validate(createNewItemSchema, response)).to.be.true;
-});
-if (ajv.errors) {
-    console.log(ajv.errors);
-};
 ```
 
 Данный код использует библиотеку Ajv для валидации ответа сервера по заданной JSON-схеме. Если ответ соответствует схеме, то тест будет пройден успешно.
