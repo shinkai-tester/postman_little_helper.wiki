@@ -39,9 +39,9 @@ graph TD
 
 Помимо скриптов на уровне запроса, мы можем создавать скрипты на уровне папки и на уровне коллекции.
 
-![req-resp](https://github.com/shinkai-tester/postman_little_helper/assets/57576102/b08520f2-2d02-4c97-a9ff-c33db21a8d93)
+![req-resp](https://github.com/user-attachments/assets/1a05f59d-5ea4-4cf7-ace4-bf78e760826e)
 
-![execOrder](https://github.com/shinkai-tester/postman_little_helper/assets/57576102/ab9e7bfa-366d-4be5-9108-2cc09f9dd159)
+![execOrder](https://github.com/user-attachments/assets/85ee10ed-b490-4621-9bdf-d8c429aebc08)
 
 ### Console
 Можно использовать для отладки скриптов и просмотра дополнительной информации по запросам и ответам. Найти не составляет труда: в левом нижнем углу.
