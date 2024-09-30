@@ -16,8 +16,3 @@ Postman можно скачать вот [тут](https://www.postman.com/downlo
 - [Пара слов о работе с БД в Postman](https://github.com/shinkai-tester/postman_little_helper/wiki/%D0%9F%D0%B0%D1%80%D0%B0-%D1%81%D0%BB%D0%BE%D0%B2-%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5-%D1%81-%D0%91%D0%94-%D0%B2-Postman)
 - [Полезные ссылки](https://github.com/shinkai-tester/postman_little_helper/wiki/%D0%9F%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8B%D0%B5-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8)
 
-
-Если у вас есть какие-то вопросы/предложения по поводу информации в Шпаргалке, вы можете обратиться ко мне:
-
-👩‍💻 <a target="_blank" href="https://t.me/alin_laegnor">ТЫК</a><br/>
-
