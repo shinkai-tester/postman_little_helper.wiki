@@ -1,4 +1,3 @@
-## Основные понятия для работы с Postman
 ```mermaid
 graph TD
     A[Collection] --> B[Folder]
