@@ -1,6 +1,6 @@
 ## Шпаргалка по Postman
 
-Postman можно скачать вот [тут](https://www.postman.com/downloads/), полезная документация [здесь](https://learning.postman.com/).
+Postman можно скачать вот [тут](https://www.postman.com/downloads/), полезная документация [здесь](https://learning.postman.com/docs/introduction/overview/).
 
 
 ### Содержание
