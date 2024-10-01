@@ -4,7 +4,7 @@ Postman предоставляет возможность использован
 
 Переменные в Postman обозначаются с помощью двойных фигурных скобок, например {{variable}}. Они могут быть использованы в любом месте запроса, включая URL, заголовки, тело запроса и тесты.
 
-<img src="https://github.com/shinkai-tester/postman_little_helper/assets/57576102/25c1df3d-e5a7-4785-b3f3-34928ac7b270" alt="variables" width="400">
+<img src="https://github.com/user-attachments/assets/e35f29f1-24bf-466d-89a4-7a7b8fd64efd" alt="variables" width="600">
 
 ❇️ [**Dynamic variables**](https://learning.postman.com/docs/writing-scripts/script-references/variables-list/)
 Динамические переменные позволяют генерировать случайные или уникальные значения во время выполнения запроса. Postman предлагает различные функции, такие как {{$randomInt}}, {{$timestamp}}, {{$guid}} и другие для генерации динамических значений.
