@@ -38,7 +38,7 @@ pm.environment.unset(“key”);
 ```
 Переменные среды в Postman можно создавать не только с помощью скриптов, но и через GUI:
 
-<img src="https://github.com/user-attachments/assets/48445727-437c-4cc5-a250-827e3644088b" alt="Environment quick look" width="600">
+<img src="https://github.com/user-attachments/assets/48445727-437c-4cc5-a250-827e3644088b" alt="Environment quick look" width="400">
 
 ---
 
