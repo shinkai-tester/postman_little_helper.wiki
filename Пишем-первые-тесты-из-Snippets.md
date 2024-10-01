@@ -18,3 +18,12 @@ Snippets - набор готовых тестов/фрагментов кода,
 pm.test("Проверка статуса ответа", function() {
     pm.response.to.have.status(200);
 });
+```
+
+В Postman сниппеты можно найти в боковой панели **Snippets**, которая появляется при открытии вкладок **Pre-request** и **Post-response** в интерфейсе Postman. Доступ к сниппетам можно получить как для *Pre-request* (скрипты, выполняющиеся перед запросом), так и для *Post-response* (проверки, выполняемые после получения ответа):
+
+![image](https://github.com/user-attachments/assets/99b03d8c-eb9c-46ad-9043-a8ccc2ccfc82)
+
+
+![image](https://github.com/user-attachments/assets/5c76a956-74b7-4ac9-909e-81228c88e4e3)
+
