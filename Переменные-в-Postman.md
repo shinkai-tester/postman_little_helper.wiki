@@ -19,12 +19,6 @@ Postman предоставляет возможность использован
 
 Переменные данных (Data variables) могут быть получены из внешних файлов CSV или JSON. Они позволяют определить наборы данных, которые можно использовать при выполнении коллекций с помощью Newman или Collection Runner. Значения переменных данных имеют текущее значение, которое не сохраняется после выполнения запроса или коллекции.
 
-<img width="529" alt="request_data_vars" src="https://github.com/shinkai-tester/postman_little_helper/assets/57576102/e12e62f6-a7e1-4db7-8dab-73506402f774"><img width="529" alt="console_log_data_vars" src="https://github.com/shinkai-tester/postman_little_helper/assets/57576102/b1deee80-041e-4358-b261-edb35f05c914">
-
-<img width="810" alt="select_file" src="https://github.com/shinkai-tester/postman_little_helper/assets/57576102/a1e5736e-1dc6-40bb-8c26-a4e12946589c">
-
-<img width="810" alt="console_data_vars" src="https://github.com/shinkai-tester/postman_little_helper/assets/57576102/d5059408-d2e1-49da-9969-b89528980de8">
-
 ❇️ **Environment variables**
 
 Это глобальные переменные, которые можно определить в Postman и использовать в разных коллекциях и запросах. Они позволяют хранить конфиденциальную информацию, такую как токены доступа или секреты, и использовать их в различных запросах и скриптах.
