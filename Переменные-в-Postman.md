@@ -66,7 +66,7 @@ pm.collectionVariables.unset("variable_key");
 
 Также переменными коллекции можно управлять через GUI Postman:
 
-<img src="https://github.com/shinkai-tester/postman_little_helper/assets/57576102/0aa00af9-2d3b-4607-aed7-d9a214ca61c2" alt="Collection vars" width="800">
+<img src="https://github.com/user-attachments/assets/15705294-a520-43b0-b0d0-dbbb2ee559cf" alt="Collection vars" width="900">
 
 ❇️ **Global variables**
 
@@ -88,4 +88,15 @@ pm.globals.unset(“key”);
 
 Также глобальными переменными можно управлять через GUI Postman:
 
-<img src="https://github.com/shinkai-tester/postman_little_helper/assets/57576102/5bb8b7f7-361f-4298-ad98-8f20eb162539" alt="Global vars" width="800">
+<img src="https://github.com/user-attachments/assets/0d97727e-4af2-4817-95cb-2f87f9f4ebfe" alt="Global vars" width="500">
+
+🔒 **Vault variables**
+
+Это защищенные переменные, предназначенные для хранения чувствительных данных, таких как API-ключи, пароли и токены. Эти переменные хранятся только локально и не синхронизируются с облаком Postman.
+
+Подробнее о vault переменных можно почитать в [официальной документации](https://learning.postman.com/docs/sending-requests/postman-vault/postman-vault-secrets/).
+
+<img src="https://github.com/user-attachments/assets/c9a548bf-e7c6-41b8-8960-f75a28078b66" alt="Vault view" width="500">
+
+<img src="https://github.com/user-attachments/assets/6426d779-c76f-48e1-9f13-b29e856a3e09" alt="Vault vars" width="800">
+
