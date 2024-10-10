@@ -6,7 +6,7 @@
 
 Например, у [Ольги Назиной](http://testbase.ru/olga-nazina) есть тестовое [Shop API](http://shop.bugred.ru/), в котором можно получить информацию о товаре из БД. То есть подобное можно реализовать в своем проекте, например, на тестовом окружении, договорившись с разработчиками.
 
-Пример от [Леры](https://t.me/luckylera): она смогла подключиться к Oracle БД из Postman, используя `pm.sendRequest()`. В примере показана отправка SQL-запроса к базе данных Oracle.
+Пример от [Леры](https://t.me/lera_engineerqa): она смогла подключиться к Oracle БД из Postman, используя `pm.sendRequest()`. В примере показана отправка SQL-запроса к базе данных Oracle.
 
 ```javascript
 const query = "select ID, PACKAGE_ID from APPLICATION where CONTRACT_NUMBER = :CONTRACT_NUMBER"; //запрос, который мы хотим выполнить в базе
